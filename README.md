@@ -1,5 +1,8 @@
 # Tidy Byte Tools plugins for Claude Code
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/claude-plugins/blob/main/LICENSE)
+[![Tests](https://github.com/tidybytetools/claude-plugins/actions/workflows/validate.yml/badge.svg)](https://github.com/tidybytetools/claude-plugins/actions/workflows/validate.yml)
+
 One place to install all our free Claude Code plugins. Every plugin is MIT licensed, lives in its own repo with tests, and is read-first: none of them pre-approves editing, pushing or deleting.
 
 ## Add the catalog
