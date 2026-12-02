@@ -1,0 +1,97 @@
+{
+  "name": "tidybytetools",
+  "owner": {
+    "name": "Tidy Byte Tools",
+    "url": "https://tidybytetools.github.io"
+  },
+  "metadata": {
+    "description": "Free, MIT-licensed Claude Code plugins from Tidy Byte Tools: plain writing, context cost audits, JSON repair, safe slash commands, n8n linting and an agent safety scan.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "anti-slop-rules",
+      "source": {
+        "source": "github",
+        "repo": "tidybytetools/anti-slop-rules"
+      },
+      "description": "12 plain-writing rules and a de-slop skill so agents write READMEs, docs, commits and PR text in plain words.",
+      "category": "writing",
+      "homepage": "https://github.com/tidybytetools/anti-slop-rules",
+      "license": "MIT",
+      "author": {
+        "name": "Tidy Byte Tools"
+      }
+    },
+    {
+      "name": "agent-cost-saver",
+      "source": {
+        "source": "github",
+        "repo": "tidybytetools/agent-cost-saver"
+      },
+      "description": "Audit what Claude Code, Cursor and Codex load on every request (CLAUDE.md, AGENTS.md, rules, MCP servers) and get a ranked fix list. Read-only.",
+      "category": "productivity",
+      "homepage": "https://github.com/tidybytetools/agent-cost-saver",
+      "license": "MIT",
+      "author": {
+        "name": "Tidy Byte Tools"
+      }
+    },
+    {
+      "name": "json-repair-skill",
+      "source": {
+        "source": "github",
+        "repo": "tidybytetools/json-repair-skill"
+      },
+      "description": "Repair broken JSON from AI chats and exports: trailing commas, smart quotes, comments, unquoted keys, fences, missing brackets.",
+      "category": "data",
+      "homepage": "https://github.com/tidybytetools/json-repair-skill",
+      "license": "MIT",
+      "author": {
+        "name": "Tidy Byte Tools"
+      }
+    },
+    {
+      "name": "claude-code-commands",
+      "source": {
+        "source": "github",
+        "repo": "tidybytetools/claude-code-commands"
+      },
+      "description": "8 read-first slash commands (/explain-repo, /review-diff, /handoff and more), a CLAUDE.md template and the .claude folder map.",
+      "category": "productivity",
+      "homepage": "https://github.com/tidybytetools/claude-code-commands",
+      "license": "MIT",
+      "author": {
+        "name": "Tidy Byte Tools"
+      }
+    },
+    {
+      "name": "n8n-lint",
+      "source": {
+        "source": "github",
+        "repo": "tidybytetools/n8n-lint"
+      },
+      "description": "Lint n8n workflow JSON (27 rules) and look up 572 real node types so agents stop inventing them.",
+      "category": "automation",
+      "homepage": "https://github.com/tidybytetools/n8n-lint",
+      "license": "MIT",
+      "author": {
+        "name": "Tidy Byte Tools"
+      }
+    },
+    {
+      "name": "agent-safety-lite",
+      "source": {
+        "source": "github",
+        "repo": "tidybytetools/agent-safety-lite"
+      },
+      "description": "12-check scan of Claude Code / Cursor setups for leaked secrets, Bash(*) permissions and unsafe hooks.",
+      "category": "security",
+      "homepage": "https://github.com/tidybytetools/agent-safety-lite",
+      "license": "MIT",
+      "author": {
+        "name": "Tidy Byte Tools"
+      }
+    }
+  ]
+}
