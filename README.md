@@ -29,4 +29,4 @@ Update later with `/plugin marketplace update tidybytetools`.
 ## Paid kits (optional)
 The free plugins stand on their own. If you want more, the bigger kits are on Gumroad: https://tidybyte.gumroad.com
 
-Made by Tidy Byte Tools · https://tidybytetools.github.io
+Made by Tidy Byte Tools · https://tidybytetools.com
